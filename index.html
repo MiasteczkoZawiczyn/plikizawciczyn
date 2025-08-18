@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKM Zawiczyn - Sp. z o.o.</title>
+    <!-- Google Fonts for 'Inter' font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        /* CSS for smooth transitions between sections */
+        .page-section {
+            display: none; /* Hide all sections by default */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .page-section.active {
+            display: block; /* Show the active section */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo/Company Name -->
+            <a href="#home" class="text-2xl font-bold text-gray-900">
+                <span class="text-indigo-600">PKM</span> Zawiczyn
+            </a>
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">O nas</a>
+                <a href="#schedule" class="text-gray-600 hover:text-indigo-600 transition duration-300">Linie i rozkład</a>
+                <a href="#news" class="text-gray-600 hover:text-indigo-600 transition duration-300">Aktualności</a>
+                <a href="#tickets" class="text-gray-600 hover:text-indigo-600 transition duration-300">Bilety</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300">Kontakt</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-600 hover:text-indigo-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <a href="#about" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-100">O nas</a>
+            <a href="#schedule" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-100">Linie i rozkład</a>
+            <a href="#news" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-100">Aktualności</a>
+            <a href="#tickets" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-100">Bilety</a>
+            <a href="#contact" class="block px-4 py-3 text-sm text-gray-700 hover:bg-gray-100">Kontakt</a>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <!-- Home Section -->
+        <section id="home" class="page-section active bg-indigo-600 text-white py-16 md:py-24 text-center rounded-b-3xl shadow-lg">
+            <div class="container mx-auto px-4">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4">
+                    PKM Zawiczyn
+                </h1>
+                <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                    Twoja droga po mieście. Szybko, wygodnie i ekologicznie.
+                </p>
+                <a href="#schedule" class="bg-white text-indigo-600 font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                    Sprawdź rozkład jazdy
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section (Now a proper subpage) -->
+        <section id="about" class="page-section container mx-auto px-4 py-16 md:py-20">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">
+                        O Przedsiębiorstwie Komunikacji Miejskiej w Zawiczynie
+                    </h2>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        PKM Zawiczyn Sp. z o.o. to zaufany partner w codziennych podróżach po mieście. Od 1995 roku dostarczamy mieszkańcom Zawiczyna komfortowe i punktualne usługi transportowe. Nasza flota składa się z nowoczesnych, ekologicznych pojazdów, a doświadczeni kierowcy dbają o bezpieczeństwo każdego pasażera. Naszym celem jest ciągłe rozwijanie siatki połączeń i wprowadzanie innowacyjnych rozwiązań, aby ułatwić mieszkańcom Zawiczyna korzystanie z transportu publicznego.
+                    </p>
+                    <a href="#contact" class="text-indigo-600 font-semibold hover:underline">
+                        Dowiedz się więcej o naszej misji →
+                    </a>
+                </div>
+                <div class="lg:w-1/2">
+                    <img src="https://placehold.co/800x500/A5B4FC/FFFFFF?text=Nowoczesny+Autobus" alt="Nowoczesny autobus miejski PKM Zawiczyn" class="w-full h-auto object-cover rounded-xl shadow-xl transform hover:scale-105 transition duration-300">
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="page-section container mx-auto px-4 py-16 md:py-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-gray-900">
+                Linie i rozkład jazdy
+            </h2>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    Poniżej znajdziesz informacje o wszystkich naszych liniach autobusowych. Aby sprawdzić szczegółowy rozkład jazdy, wybierz numer linii.
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-700">
+                    <li>Linia 1: Centrum - Dworzec Kolejowy</li>
+                    <li>Linia 2: Osiedle Słoneczne - Rynek</li>
+                    <li>Linia 3: Szpital - Cmentarz</li>
+                    <li>Linia 4: Stare Miasto - Nowa Huta</li>
+                    <li>Linia 5: Politechnika - Park Miejski</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Tickets Section -->
+        <section id="tickets" class="page-section container mx-auto px-4 py-16 md:py-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-gray-900">
+                Informacje o biletach
+            </h2>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    W naszych autobusach obowiązują następujące rodzaje biletów:
+                </p>
+                <ul class="list-disc list-inside space-y-2 text-gray-700">
+                    <li>Bilet jednorazowy: 4,00 zł</li>
+                    <li>Bilet 24-godzinny: 12,00 zł</li>
+                    <li>Bilet miesięczny (normalny): 100,00 zł</li>
+                    <li>Bilet miesięczny (ulgowy): 50,00 zł</li>
+                </ul>
+                <p class="text-gray-700 leading-relaxed mt-4">
+                    Bilety można zakupić w biletomatach, w wybranych kioskach lub u kierowcy (tylko bilet jednorazowy, płatność gotówką).
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section container mx-auto px-4 py-16 md:py-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-gray-900">
+                Kontakt
+            </h2>
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                <p class="text-gray-700 mb-2"><strong>Adres:</strong> ul. Klonowa 10, 00-123 Zawiczyn</p>
+                <p class="text-gray-700 mb-2"><strong>Telefon:</strong> 123 456 789</p>
+                <p class="text-gray-700 mb-2"><strong>Email:</strong> <a href="mailto:kontakt@pkmzawiczyn.pl" class="text-indigo-600 hover:underline">kontakt@pkmzawiczyn.pl</a></p>
+            </div>
+        </section>
+
+        <!-- News List Section (now dynamic) -->
+        <section id="news" class="page-section container mx-auto px-4 py-16 md:py-20">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">
+                Najnowsze aktualności
+            </h2>
+            <div id="news-list-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- News items will be dynamically inserted here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Single News Article Section (new) -->
+        <section id="news-article" class="page-section container mx-auto px-4 py-16 md:py-20">
+            <a href="#news" class="inline-flex items-center text-indigo-600 hover:underline mb-8">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                </svg>
+                Powrót do aktualności
+            </a>
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 id="news-title" class="text-3xl md:text-4xl font-bold text-gray-900 mb-4"></h2>
+                <p id="news-date" class="text-sm text-gray-500 mb-6"></p>
+                <div id="news-content" class="prose text-gray-700">
+                    <!-- Article content will be inserted here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 rounded-t-3xl shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Kontakt</h3>
+                    <p class="text-gray-300">PKM Zawiczyn Sp. z o.o.<br>ul. Klonowa 10<br>00-123 Zawiczyn</p>
+                    <p class="text-gray-300 mt-2">tel: 123 456 789<br>email: <a href="mailto:kontakt@pkmzawiczyn.pl" class="hover:underline">kontakt@pkmzawiczyn.pl</a></p>
+                </div>
+                <!-- Navigation Links -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Szybkie linki</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition duration-300">O nas</a></li>
+                        <li><a href="#schedule" class="text-gray-300 hover:text-white transition duration-300">Rozkład jazdy</a></li>
+                        <li><a href="#news" class="text-gray-300 hover:text-white transition duration-300">Aktualności</a></li>
+                        <li><a href="#tickets" class="text-gray-300 hover:text-white transition duration-300">Bilety</a></li>
+                    </ul>
+                </div>
+                <!-- Social Media -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Śledź nas</h3>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.873v-6.985h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.77l-.443 2.89h-2.327v6.985C18.343 21.128 22 16.991 22 12z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.477 2 12c0 4.29 2.518 7.94 6.136 9.43L8.5 20.84V16.5c0-.5-.5-.5-1 0-.5.5-1.5.5-2 0-.5-.5-.5-1.5 0-2 .5-.5 1.5-.5 2 0 .5.5 1 1.5 1 2.5 0 2 1.5 2.5 2 3 .5-.5.5-1.5 0-2.5-1-1.5-1-3.5 0-5.5 1.5-3 4-3 5.5-3 1.5 0 3 .5 4 1.5V6a2 2 0 00-2-2h-2V2H12zM12 18c-3.313 0-6-2.687-6-6s2.687-6 6-6 6 2.687 6 6-2.687 6-6 6z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-gray-500 text-sm">
+                &copy; 2024 PKM Zawiczyn Sp. z o.o. Wszelkie prawa zastrzeżone.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tablica danych zawierająca wszystkie aktualności
+        // Możesz tutaj łatwo dodawać, edytować lub usuwać wpisy.
+        const newsData = [
+            {
+                id: 1,
+                date: '25 Lipca 2024',
+                title: 'Zmiana rozkładu jazdy linii 5 i 7',
+                summary: 'Od 1 sierpnia 2024 r. wprowadzamy drobne korekty w rozkładach linii nr 5 i 7...',
+                content: `
+                    <p>Zarząd PKM Zawiczyn informuje, że w związku z remontem drogi w dzielnicy Przemysłowej, od dnia <strong>1 sierpnia 2024 roku</strong> wprowadzamy tymczasowe zmiany w rozkładzie jazdy linii 5 i 7.</p>
+                    <p>Autobusy linii nr 5 będą kursować zmienioną trasą, omijając przystanek "Przemysłowa", natomiast linia nr 7 będzie kursować z większą częstotliwością w godzinach szczytu. Prosimy pasażerów o zapoznanie się z nowymi rozkładami na naszej stronie lub w aplikacji mobilnej.</p>
+                `
+            },
+            {
+                id: 2,
+                date: '15 Lipca 2024',
+                title: 'Nowa aplikacja mobilna "Zawiczyn Komunikacja"',
+                summary: 'Z przyjemnością informujemy o uruchomieniu naszej nowej aplikacji mobilnej...',
+                content: `
+                    <p>Z radością ogłaszamy premierę naszej nowej, bezpłatnej aplikacji mobilnej "Zawiczyn Komunikacja" dostępnej na systemy Android i iOS. Aplikacja umożliwia zakup biletów, sprawdzanie rozkładu jazdy w czasie rzeczywistym oraz śledzenie lokalizacji autobusów na mapie. Zapraszamy do pobierania!</p>
+                `
+            },
+            {
+                id: 3,
+                date: '10 Czerwca 2024',
+                title: 'Bezpłatne przejazdy w Dniu Bez Samochodu',
+                summary: 'W Dniu Bez Samochodu, 22 września, wszystkie przejazdy naszymi autobusami są bezpłatne...',
+                content: `
+                    <p>Jak co roku, w ramach ogólnopolskiej akcji "Dzień Bez Samochodu", wszyscy pasażerowie mogą korzystać z naszych usług transportowych bezpłatnie przez cały dzień 22 września. Zachęcamy do zostawienia samochodu w domu i przesiadki na transport publiczny, wspierając w ten sposób ekologię.</p>
+                `
+            }
+        ];
+
+        // Let's declare the mobile menu variables outside the event listener
+        // so they are accessible by all functions in this script.
+        let mobileMenuButton;
+        let mobileMenu;
+
+        // Function to render the list of news articles
+        function renderNewsList() {
+            const container = document.getElementById('news-list-container');
+            container.innerHTML = ''; // Clear previous content
+
+            newsData.forEach(item => {
+                const articleHtml = `
+                    <a href="#news-article-${item.id}" class="bg-white p-6 rounded-xl shadow-lg transform hover:scale-105 transition duration-300 block">
+                        <p class="text-sm text-gray-500 mb-2">${item.date}</p>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">${item.title}</h3>
+                        <p class="text-gray-700 text-sm">${item.summary}</p>
+                    </a>
+                `;
+                container.innerHTML += articleHtml;
+            });
+        }
+
+        // Function to render a single news article
+        function renderNewsArticle(id) {
+            const article = newsData.find(item => item.id == id);
+            if (article) {
+                document.getElementById('news-title').textContent = article.title;
+                document.getElementById('news-date').textContent = article.date;
+                document.getElementById('news-content').innerHTML = article.content;
+            } else {
+                // Fallback for non-existent article
+                document.getElementById('news-title').textContent = 'Brak artykułu';
+                document.getElementById('news-date').textContent = '';
+                document.getElementById('news-content').innerHTML = '<p>Wybrany artykuł nie istnieje.</p>';
+            }
+        }
+
+        // Simple routing function based on URL hash
+        function router() {
+            const hash = window.location.hash.substring(1); // Get hash without the '#'
+            const sections = document.querySelectorAll('.page-section');
+
+            // Hide all sections
+            sections.forEach(section => section.classList.remove('active'));
+
+            // Check if hash is for a news article
+            if (hash.startsWith('news-article-')) {
+                const newsId = hash.split('-')[2];
+                document.getElementById('news-article').classList.add('active');
+                renderNewsArticle(newsId);
+            } else {
+                // Show the corresponding section based on hash
+                const targetSection = document.getElementById(hash);
+                if (targetSection) {
+                    targetSection.classList.add('active');
+                } else {
+                    // Default to home if hash is empty or invalid
+                    document.getElementById('home').classList.add('active');
+                }
+            }
+        }
+
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', () => {
+            // Assign the variables here after the DOM is loaded
+            mobileMenuButton = document.getElementById('mobile-menu-button');
+            mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Initial render of the news list
+            renderNewsList();
+
+            // Initial routing when the page loads
+            router();
+        });
+
+        // Listen for hash changes to update the page content
+        window.addEventListener('hashchange', router);
+
+        // Make sure all nav links trigger the router and close the mobile menu
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', () => {
+                // Check if the mobile menu is visible and close it
+                if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
